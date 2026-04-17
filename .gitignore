@@ -1,0 +1,14 @@
+# Data files
+*.hdf5
+*.h5
+Hackathon_training/
+prediction/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Misc
+img/

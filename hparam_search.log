@@ -1,0 +1,84 @@
+============================================================
+Device : cpu
+Start  : 2026-04-17 01:03:03
+============================================================
+
+Loading data...
+Traceback (most recent call last):
+  File "E:\Hackathon\AI-Hackathon-2026\hparam_search.py", line 87, in <module>
+    trS, trN, wl, tr_ids = load_hdf5(TRAIN_HDF5)
+                           ~~~~~~~~~^^^^^^^^^^^^
+  File "E:\Hackathon\AI-Hackathon-2026\hparam_search.py", line 75, in load_hdf5
+    with h5py.File(path, 'r') as f:
+         ~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Roaming\Python\Python313\site-packages\h5py\_hl\files.py", line 555, in __init__
+    fid = make_fid(name, mode, userblock_size, fapl, fcpl, swmr=swmr)
+  File "C:\Users\admin\AppData\Roaming\Python\Python313\site-packages\h5py\_hl\files.py", line 232, in make_fid
+    fid = h5f.open(name, flags, fapl=fapl)
+  File "h5py/_objects.pyx", line 54, in h5py._objects.with_phil.wrapper
+  File "h5py/_objects.pyx", line 55, in h5py._objects.with_phil.wrapper
+  File "h5py/h5f.pyx", line 106, in h5py.h5f.open
+FileNotFoundError: [Errno 2] Unable to synchronously open file (unable to open file: name = '/root\Training_SpectralData.hdf5', errno = 2, error message = 'No such file or directory', flags = 0, o_flags = 0)
+============================================================
+Device : cpu
+Start  : 2026-04-17 01:03:54
+============================================================
+
+Loading data...
+Traceback (most recent call last):
+  File "E:\Hackathon\AI-Hackathon-2026\hparam_search.py", line 91, in <module>
+    trS, trN, wl, tr_ids = load_hdf5(TRAIN_HDF5)
+                           ~~~~~~~~~^^^^^^^^^^^^
+  File "E:\Hackathon\AI-Hackathon-2026\hparam_search.py", line 79, in load_hdf5
+    with h5py.File(path, 'r') as f:
+         ~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Roaming\Python\Python313\site-packages\h5py\_hl\files.py", line 555, in __init__
+    fid = make_fid(name, mode, userblock_size, fapl, fcpl, swmr=swmr)
+  File "C:\Users\admin\AppData\Roaming\Python\Python313\site-packages\h5py\_hl\files.py", line 232, in make_fid
+    fid = h5f.open(name, flags, fapl=fapl)
+  File "h5py/_objects.pyx", line 54, in h5py._objects.with_phil.wrapper
+  File "h5py/_objects.pyx", line 55, in h5py._objects.with_phil.wrapper
+  File "h5py/h5f.pyx", line 106, in h5py.h5f.open
+FileNotFoundError: [Errno 2] Unable to synchronously open file (unable to open file: name = '/root\Training_SpectralData.hdf5', errno = 2, error message = 'No such file or directory', flags = 0, o_flags = 0)
+============================================================
+Device : cpu
+Start  : 2026-04-17 01:05:21
+============================================================
+
+Loading data...
+Traceback (most recent call last):
+  File "E:\Hackathon\AI-Hackathon-2026\hparam_search.py", line 91, in <module>
+    trS, trN, wl, tr_ids = load_hdf5(TRAIN_HDF5)
+                           ~~~~~~~~~^^^^^^^^^^^^
+  File "E:\Hackathon\AI-Hackathon-2026\hparam_search.py", line 79, in load_hdf5
+    with h5py.File(path, 'r') as f:
+         ~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Roaming\Python\Python313\site-packages\h5py\_hl\files.py", line 555, in __init__
+    fid = make_fid(name, mode, userblock_size, fapl, fcpl, swmr=swmr)
+  File "C:\Users\admin\AppData\Roaming\Python\Python313\site-packages\h5py\_hl\files.py", line 232, in make_fid
+    fid = h5f.open(name, flags, fapl=fapl)
+  File "h5py/_objects.pyx", line 54, in h5py._objects.with_phil.wrapper
+  File "h5py/_objects.pyx", line 55, in h5py._objects.with_phil.wrapper
+  File "h5py/h5f.pyx", line 106, in h5py.h5f.open
+FileNotFoundError: [Errno 2] Unable to synchronously open file (unable to open file: name = '/root\Training_SpectralData.hdf5', errno = 2, error message = 'No such file or directory', flags = 0, o_flags = 0)
+============================================================
+Device : cpu
+Start  : 2026-04-17 01:08:48
+============================================================
+
+Loading data...
+Traceback (most recent call last):
+  File "E:\Hackathon\AI-Hackathon-2026\hparam_search.py", line 91, in <module>
+    trS, trN, wl, tr_ids = load_hdf5(TRAIN_HDF5)
+                           ~~~~~~~~~^^^^^^^^^^^^
+  File "E:\Hackathon\AI-Hackathon-2026\hparam_search.py", line 79, in load_hdf5
+    with h5py.File(path, 'r') as f:
+         ~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Roaming\Python\Python313\site-packages\h5py\_hl\files.py", line 555, in __init__
+    fid = make_fid(name, mode, userblock_size, fapl, fcpl, swmr=swmr)
+  File "C:\Users\admin\AppData\Roaming\Python\Python313\site-packages\h5py\_hl\files.py", line 232, in make_fid
+    fid = h5f.open(name, flags, fapl=fapl)
+  File "h5py/_objects.pyx", line 54, in h5py._objects.with_phil.wrapper
+  File "h5py/_objects.pyx", line 55, in h5py._objects.with_phil.wrapper
+  File "h5py/h5f.pyx", line 106, in h5py.h5f.open
+FileNotFoundError: [Errno 2] Unable to synchronously open file (unable to open file: name = 'E:\Hackathon\AI-Hackathon-2026\Training_SpectralData.hdf5', errno = 2, error message = 'No such file or directory', flags = 0, o_flags = 0)
